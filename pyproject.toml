@@ -1,0 +1,11 @@
+[project]
+name = "flexistore"
+version = "1.0.0"
+description = "A simple, robust e-commerce application framework."
+authors = [
+    {name = "Zachary"}
+]
+requires-python = ">=3.8"
+
+[tool.setuptools]
+packages = ["ecommerce", "ppm_products"]
